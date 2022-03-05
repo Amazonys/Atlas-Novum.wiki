@@ -1,1 +1,1 @@
-Welcome to the Imperialism Reinvigorated wiki!
+Welcome to the Atlas Novum wiki!
