@@ -1,0 +1,1 @@
+Estates in Atlas Novum are far more complicated in vanilla. Their privileges can be upgraded throughout the game, and you can find a tutorial/meta guide here.
