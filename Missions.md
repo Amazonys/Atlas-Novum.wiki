@@ -1,8 +1,12 @@
-Countries with Mission Modules:
+#Mission Modules
+
+###Countries with Mission Modules:
 * Portugal (initial modules released)
 * Castile (in development)
 * Osmaniye (in development)
 
-Countries with updated vanilla Missions:
+#Adapted Vanilla Missions
+
+###Countries with updated vanilla Missions:
 * Venice (in progress)
 * Florence (in progress)
