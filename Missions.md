@@ -7,7 +7,7 @@
 * Osmaniye (in development)
 
 # Adapted Vanilla Missions
-## Functionality
+### Functionality
 
 #### Countries with updated vanilla Missions
 * Venice (in progress)
