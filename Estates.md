@@ -27,6 +27,6 @@ Privileges
 * Salt Controls ()
 
 ### Meta
-In terms of ease of upgrading, Prestige & Splendor, Advisory Apparatus, and Court Politics are often a good place to start, mostly requiring values you can get through normal play, and easily upgradable privileges.
+In terms of focus, Prestige & Splendor, Advisory Apparatus, and Court Politics are often a good place to start, mostly requiring values you can get through normal play, and easily upgradable privileges.
 
 Similarly, Court Prerogative and Power of Appointment
