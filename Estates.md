@@ -39,23 +39,23 @@ The Bureaucracy is very important to the functioning of your state, and along wi
 
 ### Breakdown
 Rights
-* Revenue Collection () {}
-* Central Administration () {}
-* Local Administration () {}
-* Legislative Apparatus () {}
-* Provision of Justice () {}
+* **Revenue Collection** _() {}_ - Requires
+* **Central Administration** _(Hard) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative, Power of Appointment
+* **Local Administration** _() {Very Important}_ - Requires
+* **Legislative Apparatus** _() {}_ - Requires
+* **Provision of Justice** _() {}_ - Requires
 
 Privileges
-* Bureaucratic Hierarchy () {}
-* Institutional Oversight () {}
-* Bureaucratic Politicization () {}
-* Public Banking () {}
-* Tenure of Office () {}
-* Sale of Office () {}
-* Official Wages () {}
-* Recruitment & Examination () {}
-* Right of Mint () {}
-* Economic Regulation () {}
+* **Bureaucratic Hierarchy** _() {}_ - Requires
+* **Institutional Oversight** _() {}_ - Requires
+* **Bureaucratic Politicization** _() {}_ - Requires
+* **Public Banking** _() {}_ - Requires
+* **Tenure of Office** _() {}_ - Requires
+* **Sale of Office** _() {}_ - Requires
+* **Official Wages** _() {}_ - Requires
+* **Recruitment & Examination** _() {}_ - Requires
+* **Right of Mint** _() {}_ - Requires
+* **Economic Regulation** _() {}_ - Requires
 
 ### Meta
 
