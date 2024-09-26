@@ -3,23 +3,23 @@ Estates in Atlas Novum are far more complicated in vanilla. Their privileges can
 
 Estates currently have six reworked types: the Court, the Bureaucracy, the Military, the Clergy, the Nobility, and the Burghers. Their privileges are divided between two types, Rights and Privileges, and will be referred to as such.
 
-Below, each privilege will be ranked by ease of upgrade in (parenthesis), and importance in {brackets}.
+Below, each privilege will be ranked by ease of upgrade in (parenthesis), and importance in {brackets}. Ease of upgrade can be Very Easy, Easy, Moderate, Hard, and Very Hard, depending on the complexity and number of privilege prerequisites required. Importance can be Irrelevant, Unimportant, Important, and Very Important, depending on necessity to other privileges, or functionality of your nation.
 
 ## The Court
 The Court and its status is integral to the progression of the other five estates. 
 
 ### Breakdown
 Rights
-* **Court Authority** _(Hard) {Very Important}_ - Requires Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment
+* **Court Authority** _(Hard) {Very Important}_ - Requires Legitimacy Equivalent, Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment
 * **Revenue & Tribute** _(Moderate) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative
 * **Prestige & Splendor** _(Easy) {Unimportant}_ - Requires Prestige, Splendor, and Court Patronage
-* **Advisory Apparatus** _(Easy) {Important}_ - Requires hired Advisors of certain skill, Power of Appointment
+* **Advisory Apparatus** _(Easy) {Important}_ - Requires hired advisors of certain skill, Power of Appointment
 * **Court Politics** _(Moderate) {Important}_ - Requires Court Authority, Court Hierarchy, Court Prerogative, Court Patronage
 
 Privileges
-* **Court Hierarchy** _(Moderate) {Important}_ - Requires
+* **Court Hierarchy** _(Hard) {Important}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Prerogative, Court Titles, Power of Appointment
 * **Court Prerogative** _(Very Easy) {Important}_ - Requires Legitimacy Equivalent, Court Hierarchy
-* **Court Titles** _(Moderate) {}_ - Requires
+* **Court Titles** _() {}_ - Requires
 * **Power of Appointment** _(Easy) {Important}_ - Requires Court Hierarchy, Court Prerogative
 * **Foreign Affairs** _(Moderate) {Unimportant}_ - Requires Power of Appointment, Familial Service, Central Administration, Familial Appointment
 * **Familial Service** _() {}_ - Requires
@@ -29,9 +29,10 @@ Privileges
 * **Salt Controls** _(Moderate) {Unimportant}_ - Requires Court Hierarchy, Revenue Collection, Central Administration, Local Administration
 
 ### Meta
-In terms of focus, Prestige & Splendor, Advisory Apparatus, and Court Politics are often a good place to start, mostly requiring values you can get through normal play, and easily upgradable privileges.
+In terms of focus, Prestige & Splendor, Advisory Apparatus, Court Politics, Court Hierarchy, Court Prerogative, and Power of Appointment are often a good place to start, mostly requiring values you can get through normal play, and unlock further upgrades in other privileges.
 
-Similarly, Court Prerogative and Power of Appointment
+Use upgrades in those privileges to make your way through the Court Authority and Revenue & Tribute upgrades.
+
 
 ## The Bureaucracy
 The Bureaucracy is very important to the functioning of your state, and along with the Court, an important gateway to upgrading the other estates' privileges.
