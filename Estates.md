@@ -25,7 +25,7 @@ Privileges
 * **Familial Service** _() {}_ - Requires
 * **Commercial Charters** _() {}_ - Requires
 * **Court Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
-* **Right of Mint** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint,
+* **Right of Mint** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint
 * **Salt Controls** _(Moderate) {Unimportant}_ - Requires Court Hierarchy, Revenue Collection, Central Administration, Local Administration
 
 ### Meta
@@ -65,23 +65,23 @@ The Military directly affects the functioning of your military, both land and se
 
 ### Breakdown
 Rights
-* Funding & Furnishing () {}
-* Recruitment & Service () {}
-* Army Organization () {}
-* Naval Organization () {}
-* Naval Requisition () {}
+* **Funding & Furnishing** _() {}_ - Requires
+* **Recruitment & Service** _() {}_ - Requires
+* **Army Organization** _() {}_ - Requires
+* **Naval Organization** _() {}_ - Requires
+* **Naval Requisition** _() {}_ - Requires
 
 Privileges
-* Military Hierarchy () {}
-* Institutional Oversight () {}
-* Mobilization () {}
-* Military Discipline () {}
-* Officer Education () {}
-* Sale of Commission () {}
-* Official Wages () {}
-* Army Readiness () {}
-* Fortification () {}
-* Naval Recruitment () {}
+* **Military Hierarchy** _() {}_ - Requires
+* **Institutional Oversight** _() {}_ - Requires
+* **Mobilization** _() {}_ - Requires
+* **Military Discipline** _() {}_ - Requires
+* **Officer Education** _() {}_ - Requires
+* **Sale of Commission** _() {}_ - Requires
+* **Official Wages** _() {}_ - Requires
+* **Army Readiness** _() {}_ - Requires
+* **Fortification** _() {}_ - Requires
+* **Naval Recruitment** _() {}_ - Requires
 
 ### Meta
 
@@ -90,21 +90,21 @@ The Clergy affect the status of your religion, as well as education. While they 
 
 ### Breakdown
 Rights
-* Spiritual Authority () {}
-* Temporal Authority () {}
-* Clerical Administration () {}
-* Clerical Finance () {}
-* Clerical Obligations () {}
+* **Spiritual Authority** _() {}_ - Requires
+* **Temporal Authority** _() {}_ - Requires
+* **Clerical Administration** _() {}_ - Limited by religion, rarely changed
+* **Clerical Finance** _() {}_ - Requires
+* **Clerical Obligations** _() {}_ - Requires
 
 Privileges
-* Clerical Hierarchy () {}
-* Clerical Lands () {}
-* Proselytism () {}
-* Monasterial Status () {}
-* Clerical Education () {}
-* Clerical Appointment () {}
-* Charity () {}
-* Clerical Patronage () {}
+* **Clerical Hierarchy** _() {}_ - Requires
+* **Clerical Lands** _() {}_ - Requires
+* **Proselytism** _() {}_ - Requires
+* **Monasterial Status** _() {}_ - Requires
+* **Clerical Education** _() {}_ - Requires
+* **Clerical Appointment** _() {}_ - Requires
+* **Charity** _() {}_ - Requires
+* **Clerical Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
 
 ### Meta
 
@@ -114,21 +114,21 @@ The Nobility have decreasing importance throughout the game, and progressing the
 
 ### Breakdown
 Rights
-* Rural Governance () {}
-* Tenancy Rights () {}
-* Military Authority () {}
-* Noble Privileges () {}
-* Noble Obligations () {}
+* **Rural Governance** _() {}_ - Requires
+* **Tenancy Rights** _() {}_ - Requires
+* **Military Authority** _() {}_ - Requires
+* **Noble Privileges** _() {}_ - Requires
+* **Noble Obligations** _() {}_ - Requires
 
 Privileges
-* Aristocratic Hierarchy () {}
-* Inheritance Protections () {}
-* Noble Titles () {}
-* Familial Appointment () {}
-* Fish & Game Rights () {}
-* Forestry Rights () {}
-* Processing Rights () {}
-* Noble Patronage () {}
+* **Aristocratic Hierarchy** _() {}_ - Requires
+* **Inheritance Protections** _() {}_ - Requires
+* **Noble Titles** _() {}_ - Requires
+* **Familial Appointment** _() {}_ - Requires
+* **Fish & Game Rights** _() {}_ - Requires
+* **Forestry Rights** _() {}_ - Requires
+* **Processing Rights** _() {}_ - Requires
+* **Noble Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
 
 ### Meta
 
@@ -138,20 +138,20 @@ The Burghers have increasing importance throughout the game, affecting everythin
 
 ### Breakdown
 Rights
-* Urban Governance () {}
-* Commercial Law () {}
-* Professional Trades () {}
-* Financial Instruments () {}
-* Merchant Marine () {}
+* **Urban Governance** _() {}_ - Requires
+* **Commercial Law** _() {}_ - Requires
+* **Professional Trades** _() {}_ - Requires
+* **Financial Instruments** _() {}_ - Requires
+* **Merchant Marine** _() {}_ - Requires
 
 Privileges
-* Mercantile Hierarchy () {}
-* Inheritance Protections () {}
-* Speech & Assembly () {}
-* Merchant Banking () {}
-* Status of Slavery () {}
-* Privateering () {}
-* Trade Charters () {}
-* Mercantile Patronage () {}
+* **Mercantile Hierarchy** _() {}_ - Requires
+* **Inheritance Protections** _() {}_ - Requires
+* **Speech & Assembly** _() {}_ - Requires
+* **Merchant Banking** _() {}_ - Requires
+* **Status of Slavery** _() {}_ - Requires
+* **Privateering** _() {}_ - Requires
+* **Trade Charters** _() {}_ - Requires
+* **Mercantile Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
 
 ### Meta
