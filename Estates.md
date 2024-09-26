@@ -10,23 +10,23 @@ The Court and its status is integral to the progression of the other five estate
 
 ### Breakdown
 Rights
-* Court Authority (Hard) {Very Important} - Requires Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment
-* Revenue & Tribute (Moderate) {Very Important} - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative
-* Prestige & Splendor (Easy) {Unimportant} - Requires Prestige, Splendor, and Court Patronage
-* Advisory Apparatus (Easy) {Important} - Requires hired Advisors of certain skill, Power of Appointment
-* Court Politics (Moderate) {Important} - Requires Court Authority, Court Hierarchy, Court Prerogative, Court Patronage
+* **Court Authority** _(Hard) {Very Important}_ - Requires Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment
+* **Revenue & Tribute** _(Moderate) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative
+* **Prestige & Splendor** _(Easy) {Unimportant}_ - Requires Prestige, Splendor, and Court Patronage
+* **Advisory Apparatus** _(Easy) {Important}_ - Requires hired Advisors of certain skill, Power of Appointment
+* **Court Politics** _(Moderate) {Important}_ - Requires Court Authority, Court Hierarchy, Court Prerogative, Court Patronage
 
 Privileges
-* Court Hierarchy (Moderate) {Important} - Requires
-* Court Prerogative (Very Easy) {Important} - Requires Legitimacy Equivalent, Court Hierarchy
-* Court Titles (Moderate) {} - Requires
-* Power of Appointment (Easy) {Important} - Requires Court Hierarchy, Court Prerogative
-* Foreign Affairs (Moderate) {Unimportant} - Requires Power of Appointment, Familial Service, Central Administration, Familial Appointment
-* Familial Service () {} - Requires
-* Commercial Charters () {} - Requires
-* Court Patronage (Very Easy) {Irrelevant} - Can be changed anytime
-* Right of Mint (Moderate) {Unimportant} - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint,
-* Salt Controls (Moderate) {Unimportant} - Requires Court Hierarchy, Revenue Collection, Central Administration, Local Administration
+* **Court Hierarchy** _(Moderate) {Important}_ - Requires
+* **Court Prerogative** _(Very Easy) {Important}_ - Requires Legitimacy Equivalent, Court Hierarchy
+* **Court Titles** _(Moderate) {}_ - Requires
+* **Power of Appointment** _(Easy) {Important}_ - Requires Court Hierarchy, Court Prerogative
+* **Foreign Affairs** _(Moderate) {Unimportant}_ - Requires Power of Appointment, Familial Service, Central Administration, Familial Appointment
+* **Familial Service** _() {}_ - Requires
+* **Commercial Charters** _() {}_ - Requires
+* **Court Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
+* **Right of Mint** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint,
+* **Salt Controls** _(Moderate) {Unimportant}_ - Requires Court Hierarchy, Revenue Collection, Central Administration, Local Administration
 
 ### Meta
 In terms of focus, Prestige & Splendor, Advisory Apparatus, and Court Politics are often a good place to start, mostly requiring values you can get through normal play, and easily upgradable privileges.
