@@ -2,13 +2,35 @@
 ### Functionality
 
 ### Countries with Mission Modules
+**Stage 1:**
 * Portugal (initial modules released)
 * Castile (in development)
 * Osmaniye (in development)
+
+**Stage 2:**
+* England
+* France
+* Netherlands
+* Austria
+* Russia
+
+**Stage 3:**
+* Denmark
+* Sweden
+* Brandenburg
+* Poland
+
+**Stage X:**
+* Everyone else (TBD)
 
 # Adapted Vanilla Missions
 ### Functionality
 
 #### Countries with updated vanilla Missions
+* Savoy (in progress)
+* Genoa (in progress)
+* Milan (in progress)
 * Venice (in progress)
 * Florence (in progress)
+* Papal States (in progress)
+* Naples (in progress)
