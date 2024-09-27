@@ -26,8 +26,7 @@ Welcome to the [Atlas Novum](https://steamcommunity.com/sharedfiles/filedetails/
 And much more!
 
 
-### Map Starts:
-
+### Map Starts
 * 11/11 - "Reparata Varna"
 * 11/12 - "Satus Latius" - additional nations
 * 11/13 - "Plus Ultra" - maximum amount of nations for maximum pain and PC temp
