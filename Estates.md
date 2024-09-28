@@ -11,7 +11,7 @@ The Court and its status is integral to the progression of the other five estate
 ### Breakdown
 Rights
 * **Court Authority** _(Hard) {Very Important}_ - Requires Prestige & Splendor, Advisory Apparatus, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment, Central Administration
-* **Revenue & Tribute** _(Hard) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment, Revenue Collection, Bureaucratic Hierarchy, 
+* **Revenue & Tribute** _(Very Hard) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment, Revenue Collection, Bureaucratic Hierarchy
 * **Prestige & Splendor** _(Easy) {Unimportant}_ - Requires Prestige, Splendor, and Court Patronage
 * **Advisory Apparatus** _(Easy) {Important}_ - Requires hired advisors of certain skill, Power of Appointment
 * **Court Politics** _(Moderate) {Important}_ - Requires Court Authority, Court Hierarchy, Court Prerogative, Court Patronage
@@ -22,8 +22,8 @@ Privileges
 * **Court Titles** _(Moderate) {Unimportant}_ - Requires Court Authority, Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative
 * **Power of Appointment** _(Easy) {Important}_ - Requires Court Hierarchy, Court Prerogative
 * **Foreign Affairs** _(Moderate) {Unimportant}_ - Requires Power of Appointment, Familial Service, Central Administration, Familial Appointment
-* **Familial Service** _() {}_ - Requires
-* **Commercial Charters** _() {}_ - Requires
+* **Familial Service** _(Moderate) {Unimportant}_ - Requires Power of Appointment, Foreign Affairs, Bureaucratic Politicization, Sale of Office, Recruitment & Examination, Sale of Commission, Familial Appointment
+* **Commercial Charters** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Court Prerogative, Central Administration, Merchant Marine, Trade Charters
 * **Court Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
 * **Right of Mint** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint
 * **Salt Controls** _(Moderate) {Unimportant}_ - Requires Court Hierarchy, Revenue Collection, Central Administration, Local Administration
