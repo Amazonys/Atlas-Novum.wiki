@@ -19,7 +19,7 @@ Rights
 Privileges
 * **Court Hierarchy** _(Hard) {Important}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Prerogative, Court Titles, Power of Appointment
 * **Court Prerogative** _(Very Easy) {Important}_ - Requires Legitimacy Equivalent, Court Hierarchy
-* **Court Titles** _() {}_ - Requires
+* **Court Titles** _(Moderate) {Unimportant}_ - Requires Court Authority, Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative
 * **Power of Appointment** _(Easy) {Important}_ - Requires Court Hierarchy, Court Prerogative
 * **Foreign Affairs** _(Moderate) {Unimportant}_ - Requires Power of Appointment, Familial Service, Central Administration, Familial Appointment
 * **Familial Service** _() {}_ - Requires
