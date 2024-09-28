@@ -107,7 +107,7 @@
 * Perfume
 * Preserves
 
-### LATENT 
+### Latent
 * Chromite
 * Coal
 * Phosphate
