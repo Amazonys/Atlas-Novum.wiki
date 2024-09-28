@@ -10,8 +10,8 @@ The Court and its status is integral to the progression of the other five estate
 
 ### Breakdown
 Rights
-* **Court Authority** _(Hard) {Very Important}_ - Requires Legitimacy Equivalent, Prestige & Splendor, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment
-* **Revenue & Tribute** _(Moderate) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative
+* **Court Authority** _(Hard) {Very Important}_ - Requires Prestige & Splendor, Advisory Apparatus, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment, Central Administration
+* **Revenue & Tribute** _(Hard) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Politics, Court Hierarchy, Court Prerogative, Power of Appointment, Revenue Collection, Bureaucratic Hierarchy, 
 * **Prestige & Splendor** _(Easy) {Unimportant}_ - Requires Prestige, Splendor, and Court Patronage
 * **Advisory Apparatus** _(Easy) {Important}_ - Requires hired advisors of certain skill, Power of Appointment
 * **Court Politics** _(Moderate) {Important}_ - Requires Court Authority, Court Hierarchy, Court Prerogative, Court Patronage
@@ -39,15 +39,15 @@ The Bureaucracy is very important to the functioning of your state, and along wi
 
 ### Breakdown
 Rights
-* **Revenue Collection** _() {}_ - Requires
+* **Revenue Collection** _(Very Hard) {Very Important}_ - Requires Court Authority, Revenue & Tribute, Advisory Apparatus, Power of Appointment, Court Right of Mint, Central Administration, Local Administration, Legislative Apparatus, Provision of Justice, Bureaucratic Hierarchy, Bureaucratic Oversight, Public Banking, Bureaucratic Wages
 * **Central Administration** _(Hard) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative, Power of Appointment
-* **Local Administration** _() {Very Important}_ - Requires
+* **Local Administration** _(Hard) {Very Important}_ - Requires
 * **Legislative Apparatus** _() {}_ - Requires
 * **Provision of Justice** _() {}_ - Requires
 
 Privileges
 * **Bureaucratic Hierarchy** _() {}_ - Requires
-* **Institutional Oversight** _() {}_ - Requires
+* **Bureaucratic Oversight** _() {}_ - Requires
 * **Bureaucratic Politicization** _() {}_ - Requires
 * **Public Banking** _() {}_ - Requires
 * **Tenure of Office** _() {}_ - Requires
@@ -73,7 +73,7 @@ Rights
 
 Privileges
 * **Military Hierarchy** _() {}_ - Requires
-* **Institutional Oversight** _() {}_ - Requires
+* **Military Oversight** _() {}_ - Requires
 * **Mobilization** _() {}_ - Requires
 * **Military Discipline** _() {}_ - Requires
 * **Officer Education** _() {}_ - Requires
