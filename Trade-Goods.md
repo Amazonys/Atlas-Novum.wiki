@@ -1,5 +1,5 @@
 # Overview
-## Immature Unrefined
+### Immature Unrefined
 * Birds
 * Bison
 * Camels - Demand affected by Mashriqi, Maghrebi, and Persian Cavalry
@@ -35,7 +35,7 @@
 * Whales
 * Wool - Demand affected by Wool
 
-## Mature Unrefined
+### Mature Unrefined
 * Apiculture
 * Alum - Demand affected by Dyes
 * Banda Spices
@@ -73,7 +73,7 @@
 * Vanilla
 * Zinc - Demand affected by Brass
 
-## Immature Refined
+### Immature Refined
 * Artifices
 * Beer
 * Bricks
@@ -97,7 +97,7 @@
 * Textiles - Demand affected by Land Units
 * Wine
 
-## Mature Refined
+### Mature Refined
 * Aluminum
 * Chemicals
 * Concrete
@@ -107,7 +107,7 @@
 * Perfume
 * Preserves
 
-## LATENT 
+### LATENT 
 * Chromite
 * Coal
 * Phosphate
