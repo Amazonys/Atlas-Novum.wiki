@@ -25,7 +25,7 @@ Privileges
 * **Familial Service** _(Moderate) {Unimportant}_ - Requires Power of Appointment, Foreign Affairs, Bureaucratic Politicization, Sale of Office, Recruitment & Examination, Sale of Commission, Familial Appointment
 * **Commercial Charters** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Court Prerogative, Central Administration, Merchant Marine, Trade Charters
 * **Court Patronage** _(Very Easy) {Irrelevant}_ - Can be changed anytime
-* **Right of Mint** _(Moderate) {Unimportant}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint
+* **Right of Mint** _(Easy) {Unimportant}_ - Requires Revenue & Tribute, Advisory Apparatus, Court Hierarchy, Bureaucracy Right of Mint
 * **Salt Controls** _(Moderate) {Unimportant}_ - Requires Court Hierarchy, Revenue Collection, Central Administration, Local Administration
 
 ### Meta
@@ -42,20 +42,20 @@ Rights
 * **Revenue Collection** _(Very Hard) {Very Important}_ - Requires Court Authority, Revenue & Tribute, Advisory Apparatus, Power of Appointment, Court Right of Mint, Central Administration, Local Administration, Legislative Apparatus, Provision of Justice, Bureaucratic Hierarchy, Bureaucratic Oversight, Public Banking, Bureaucratic Wages
 * **Central Administration** _(Hard) {Very Important}_ - Requires Court Authority, Advisory Apparatus, Court Hierarchy, Court Prerogative, Power of Appointment
 * **Local Administration** _(Hard) {Very Important}_ - Requires
-* **Legislative Apparatus** _() {}_ - Requires
-* **Provision of Justice** _() {}_ - Requires
+* **Legislative Apparatus** _(Hard) {Very Important}_ - Requires
+* **Provision of Justice** _(Hard) {Important}_ - Requires
 
 Privileges
-* **Bureaucratic Hierarchy** _() {}_ - Requires
-* **Bureaucratic Oversight** _() {}_ - Requires
-* **Bureaucratic Politicization** _() {}_ - Requires
-* **Public Banking** _() {}_ - Requires
-* **Tenure of Office** _() {}_ - Requires
-* **Sale of Office** _() {}_ - Requires
-* **Official Wages** _() {}_ - Requires
-* **Recruitment & Examination** _() {}_ - Requires
-* **Right of Mint** _() {}_ - Requires
-* **Economic Regulation** _() {}_ - Requires
+* **Bureaucratic Hierarchy** _() {Important}_ - Requires
+* **Bureaucratic Oversight** _() {Unimportant}_ - Requires
+* **Bureaucratic Politicization** _() {Unimportant}_ - Requires
+* **Public Banking** _() {Important}_ - Requires
+* **Tenure of Office** _(Very Easy) {Irrelevant}_ - Requires
+* **Sale of Office** _() {Unimportant}_ - Requires
+* **Official Wages** _() {Unimportant}_ - Requires
+* **Recruitment & Examination** _() {Unimportant}_ - Requires
+* **Right of Mint** _(Easy) {Unimportant}_ - Requires
+* **Economic Regulation** _(Moderate) {Important}_ - Requires
 
 ### Meta
 
