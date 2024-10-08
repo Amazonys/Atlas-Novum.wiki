@@ -27,7 +27,7 @@ And much more!
 
 
 ### Map Starts
-* 11/11 - "Reparata Varna"
-* 11/12 - "Satus Latius" - additional nations
-* 11/13 - "Plus Ultra" - maximum amount of nations for maximum pain and PC temp
-* 11/14 - "Maiora Imperia" - Consolidated nations, which helps to mitigate performance issues, improve MPs
+* 11/11 - "Reparata Varna" - or _Revenge for Varna_ is Atlas Novum's standard start
+* 11/12 - "Satus Latius" - or _Expanded Start_ adds more nations for you to immerse yourself in
+* 11/13 - "Plus Ultra" - or _Further Beyond_ add the maximum amount of nations for maximum pain and PC temp
+* 11/14 - "Maiora Imperia" - or _Major Empires_ features consolidated nations, which may help to mitigate performance issues, improve multiplayer games
