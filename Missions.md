@@ -3,9 +3,9 @@
 
 ### Countries with Mission Modules
 **Stage 1:**
-* Portugal (initial modules released)
+* Portugal (initial 5 modules released)
 * Castile (in development)
-* Osmaniye (in development)
+* Osmaniye (initial 2 modules released)
 
 **Stage 2:**
 * England
