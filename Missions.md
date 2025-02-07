@@ -6,6 +6,7 @@
 * Portugal (initial 5 modules released)
 * Castile (in development)
 * Osmaniye (initial 2 modules released)
+* Scandinavia (initial 2 modules released)
 
 **Stage 2:**
 * England
