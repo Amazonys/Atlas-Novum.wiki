@@ -1,7 +1,7 @@
 (WIP)
 
 Most buildings requires a Village, Town, City or Metropolis to be built.
-Exceptions are industry buildings, monasteries-cathedrals, fort buildings & marketplace/trade harbors that can be built if there is a CoT (Center of Trade) modifier.
+Exceptions are industry buildings, monasteries-cathedrals, fort buildings. Marketplace/trade harbors can be built if there is a CoT (Center of Trade) modifier.
 
 Village, Town, City and Metropolis have three prerequisites to be built:
 * Gold
